@@ -30,6 +30,7 @@
     .lead-form .form-error:empty, .lead-form .hp { display: none; }
     @media (max-width: 560px) { .lead-form .half, .lead-form .third { grid-column: 1 / -1; } .lead-form .third { grid-column: span 3; } .lead-form .city { grid-column: 1 / -1; } }
   </style>
+  <script src="/assets/js/meta-pixel.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -125,7 +126,11 @@
         fetch(form.action, { method: 'POST', body: new FormData(form), headers: { accept: 'application/json' } })
           .then(function (r) { return r.json(); })
           .then(function (r) {
-            if (r.ok) { location.href = '/thanks'; return; }
+            if (r.ok) {
+              try { if (form.elements.owns_home.value === 'Yes') sessionStorage.setItem('newLead', '1'); } catch (e) {}
+              location.href = '/thanks';
+              return;
+            }
             fail(r.message, r.fields);
           })
           .catch(function () { fail('Sorry, your request did not go through. Please check your connection and try again.'); });
