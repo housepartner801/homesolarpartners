@@ -22,7 +22,7 @@ terms.html            Terms of Use
 call.html             Lead form for ads (/call), not linked from the home page or indexed
 thanks.html           Shown after the form is sent (/thanks)
 functions/api/lead.js Checks each lead and passes it to the Google Sheet
-assets/js/meta-pixel.js  Meta Pixel, on /call and /thanks only; change its ?v= in both pages when you edit it
+assets/js/meta-pixel.js  Meta Pixel and its cookie notice, on /call and /thanks only; loads only after "Accept"; change its ?v= in both pages when you edit it
 lead-sheet/Code.gs    Google Apps Script that saves leads and emails you
 assets/css/styles.css
 assets/js/main.js     Mobile nav, header shadow, active-section highlight, video autoplay/sound (site works without JS)
