@@ -57,6 +57,7 @@ If either destination changes, update every link that points to it in `index.htm
 The consent wording is in both `call.html` and `functions/api/lead.js`. Change both together: the second is saved with each lead.
 
 ## Still to confirm
+- **Lead form consent wording** names "Sunrun representatives"; replace it with the exact company name Sunrun gives you (in `call.html` and `functions/api/lead.js`). Leads keep the wording they agreed to.
 - **Lead form consent wording** is a draft. Have it reviewed, and get Sunrun's written OK to collect and hand over leads.
 - **Contact email:** `info@homesolarpartners.com` is a placeholder (index, privacy, terms).
 - **Privacy Policy / Terms of Use** are plain-language starting points, not legal advice — have them reviewed.
