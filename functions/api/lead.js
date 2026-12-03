@@ -3,7 +3,7 @@
 
 // Saved with every lead as the record of what the person agreed to.
 // Must match the consent paragraph in call.html word for word.
-export const CONSENT = 'By clicking “Request my call,” I agree that Home Solar Partners may share my information with Sunrun, and I authorize Sunrun representatives and Home Solar Partners to contact me about solar and battery products and services by phone call, text message and email at the number and address I provided, including with automated technology and prerecorded or artificial voice messages, even if my number is on a Do Not Call list. Consent is not a condition of any purchase. Message and data rates may apply, and message frequency varies. I can reply STOP to opt out of texts, and opt out of calls or emails at any time.';
+export const CONSENT = 'By clicking “Request my call,” I confirm I am 18 or older, and I ask Home Solar Partners to share my information with Sunrun. I authorize Sunrun representatives and Home Solar Partners to contact me about solar and battery products and services by phone call, text message and email at the number and address I provided, including with automated technology and prerecorded or artificial voice messages, even if my number is on a Do Not Call list. Consent is not a condition of any purchase; to ask a question without giving consent, email info@homesolarpartners.com. Message and data rates may apply, and message frequency varies. Reply HELP for help or STOP to opt out of texts. I can opt out of calls or emails at any time.';
 
 const STATES = 'AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' ');
 

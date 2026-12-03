@@ -1,11 +1,11 @@
 // Meta Pixel for the ad pages only (/call and /thanks), loaded only after the visitor clicks "Accept" in the notice.
 // Sends page views, plus one Lead per homeowner who submits the form. Nothing typed into the form is sent.
-// Never loaded, and no notice shown, when the browser sends a Global Privacy Control signal.
+// Never loaded, and no notice shown, when the browser sends a Global Privacy Control or Do Not Track signal.
 (function () {
   'use strict';
   var ID = '1167530289082186';
   var KEY = 'adCookies'; // 'yes' or 'no', kept in this browser only
-  if (navigator.globalPrivacyControl) return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
 
   function getChoice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function setChoice(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
